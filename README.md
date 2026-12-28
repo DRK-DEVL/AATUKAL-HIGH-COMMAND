@@ -285,4 +285,5 @@ Thank you for choosing ATK Bot for your Discord server! We're constantly working
 
 *Last updated: May 2026*
 #   A A T U K A L - H I G H - C O M M A N D  
+ #   A A T U K A L - H I G H - C O M M A N D  
  
